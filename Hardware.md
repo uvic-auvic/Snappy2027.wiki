@@ -2,7 +2,7 @@
 
 # Jetson
 
-# Cameras
+# 2xCameras (Front and bottom)
 
 # IMUs 
 
@@ -12,8 +12,8 @@
 
 # STM32 
 
-# Thrusters
+# 8xThrusters
 
 # Sonar
 
-
+# Hydrophones
