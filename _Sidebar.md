@@ -4,12 +4,9 @@
 
 - [[Getting Started]]
 
-
 - [[Snappy]]
 
-
 - [[ROS2]]
-
 
 - [[Software Subsystems (Nodes)]]
 
