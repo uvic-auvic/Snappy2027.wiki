@@ -14,8 +14,7 @@ The **[[Getting Started]]** page covers:
 - Setting up Docker
 - Building the ROS 2 workspace
 - Running Snappy
-- Common ROS 2 commands
-- The current development workflow
+- Some Common ROS 2 commands
 
 ➡️ **[[Go to Getting Started]]**
 
