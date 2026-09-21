@@ -1,7 +1,7 @@
 # Hardware Overview
 
 # Jetson
-
+The computer that our code runs on and controls Snappy
 # 2xCameras (Front and bottom)
 ## Front (d455)
 Used for navigating through the course and torpedo alignment
