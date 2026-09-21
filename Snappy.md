@@ -1,5 +1,6 @@
-# What Are We Building?
-# Software Architecture
+# Snappy: Software Architecture
+
+Everything on this page runs on the Jetson under ROS 2 Humble, inside Docker. The boards (ESCs, power, BMS) have their own firmware and are covered in [[Hardware]].
 
 ```mermaid
 flowchart TD
