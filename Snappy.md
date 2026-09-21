@@ -4,10 +4,10 @@
 ```mermaid
 flowchart TD
     Drivers["Sensors and drivers"] --> StateEst["State estimation"]
-    Cameras["Cameras"] --> CompVision["Perception"]
+    Cameras["Cameras"] --> Vision["Computer Vision"]
     StateEst --> Controls["Controls"]
     StateEst --> Planner["Mission planner"]
-    CompVision --> Planner
+    Vision --> Planner
     Planner --> Controls
     Controls --> Allocator["Thruster allocator"]
     Allocator --> CanDriver["CAN driver node"]
