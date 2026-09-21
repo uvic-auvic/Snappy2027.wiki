@@ -2,8 +2,6 @@
 
 - [[Home]]
 
-- [[Decision Review]]
-
 - [[Snappy]]
 
 - [[Software Subsystems (Nodes)]]
