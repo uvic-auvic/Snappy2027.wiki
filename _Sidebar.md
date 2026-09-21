@@ -1,15 +1,17 @@
 ## Snappy2027 Wiki
 
-- **[[Home]]**
+- [[Home]]
 
-- [[Getting Started]]
+- [[Decision Review]]
 
 - [[Snappy]]
-
-- [[ROS2]]
 
 - [[Software Subsystems (Nodes)]]
 
 - [[Hardware]]
-  
+
 - [[Development]]
+
+- [[Getting Started]]
+
+- [[ROS2]]
