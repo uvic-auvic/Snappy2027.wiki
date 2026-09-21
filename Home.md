@@ -16,7 +16,7 @@ The **[[Getting Started]]** page covers:
 - Running Snappy
 - Some Common ROS 2 commands
 
-➡️ **[[Go to Getting Started]]**
+➡️ **[[Getting Started]]**
 
 ---
 
