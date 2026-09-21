@@ -7,7 +7,7 @@ flowchart TD
     Cameras["Cameras"] --> CompVision["Perception"]
     StateEst --> Controls["Controls"]
     StateEst --> Planner["Mission planner"]
-    Vision --> Planner
+    CompVision --> Planner
     Planner --> Controls
     Controls --> Allocator["Thruster allocator"]
     Allocator --> CanDriver["CAN driver node"]
