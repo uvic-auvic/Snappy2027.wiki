@@ -125,9 +125,9 @@ The last piece of software before the hardware. It takes the eight thruster forc
 **What it does:** takes the target from the mission planner and the current state from state estimation, and works out how hard each thruster pushes.
 
 **What we use:**
-- **PID control.** Today this is six ordinary PIDs, one per axis (x, y, z, roll, pitch, yaw). The plan is to move heading and x/y to cascaded PID; see below.
+- **PID control.** Today this is six ordinary PIDs, one per axis (x, y, z, roll, pitch, yaw).
 - **Thruster allocator.** Converts the wanted force and torque on the body into eight thruster forces using the measured thruster positions and directions (pseudoinverse of the allocation matrix). If a thruster would exceed its limit, all thrusters scale down together so the direction of the push is kept.
-- Units are SI everywhere: metres, radians, Newtons. Orientation is a quaternion between nodes; angles only in the mission file. Why: [[Design Decisions]].
+- Units are SI everywhere: metres, radians, Newtons. Orientation is a quaternion between nodes; angles only in the mission file.
 
 # Topic/Data Flow
 # Interfaces
