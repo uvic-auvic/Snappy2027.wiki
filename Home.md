@@ -38,4 +38,6 @@ Welcome!
 
 You do not need to understand the entire software stack before contributing. A good first step is to get the repository running locally, become familiar with ROS 2, and then look through the open GitHub issues for something to work on.
 
+https://robonation.gitbook.io/robosub-resources
+
 Start with **[[Getting Started]]**.
