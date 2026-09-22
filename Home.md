@@ -40,4 +40,6 @@ You do not need to understand the entire software stack before contributing. A g
 
 https://robonation.gitbook.io/robosub-resources
 
+https://robonation.gitbook.io/robosub-resources/section-3-autonomy-challenge/3.2-task-descriptions
+
 Start with **[[Getting Started]]**.
