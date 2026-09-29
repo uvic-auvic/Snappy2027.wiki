@@ -6,4 +6,6 @@
 | Jetson → Depth Sensor  | I2C   |
 | Planner → Controller  | ROS2 Message   |
 | Planner → Controller  | ROS2 Message   |
+| Planner → Controller  | ROS2 Message   |
+| Planner → Controller  | ROS2 Message   |
 
