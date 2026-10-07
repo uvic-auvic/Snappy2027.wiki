@@ -119,27 +119,24 @@ This is the root of the ROS 2 workspace.
 
 ## Entering an Existing Development Container
 
-If the container is already running, you can enter it with:
-
+The best way to re enter the docker container is by running 
 ```bash
-docker compose -f docker/docker-compose.yml exec snappy-dev bash
+./scripts/run_docker.sh
 ```
 
-If it is not running, start it with:
+This script does the following
+
+starts it with:
 
 ```bash
 docker compose -f docker/docker-compose.yml up -d snappy-dev
 ```
 
-Then enter it:
+Then enters it with:
 
 ```bash
 docker compose -f docker/docker-compose.yml exec snappy-dev bash
 ```
-
-For more information about Docker, including the Jetson environment, see:
-
-**[[Docker Setup]]**
 
 ---
 
