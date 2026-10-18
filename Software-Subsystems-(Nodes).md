@@ -1,3 +1,4 @@
+The software architecture for the current AUV is broken into 4 main “nodes” (Estimation, Control, Autonomy, Vision), described below, with each representing a distinct process necessary for the operation of the AUV. The framework that underlies this architecture is Robot Operating System 2 (ROS2), which handles each of the 4 nodes as well as communication between them. The software for this project is primarily written in C++.
 # Estimation
 The state estimator node takes data from several sensors. The table below describes each sensor being used and the data that it collects.
 |Sensor|Description|Data|Axes|Absolute/Relative|
